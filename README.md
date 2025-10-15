@@ -1,0 +1,123 @@
+# ADK 学习项目
+
+Google Agent Development Kit (ADK) 学习项目。
+
+## 项目结构
+
+```
+learn-demo/
+├── code/                   # 代码目录
+│   ├── env/                # Python 虚拟环境
+│   ├── lesson-0/           # Lesson 0: 环境配置
+│   ├── lesson-1/           # Lesson 1: 多工具智能体
+│   ├── lesson-2/           # Lesson 2: 多智能体协作
+│   ├── lesson-3/           # Lesson 3: 记忆与安全
+│   ├── .env.example        # 环境变量模板
+│   ├── requirements.txt    # 依赖列表
+│   └── hello_adk.py        # 示例代码
+├── docs/                   # 教程文档
+│   ├── lesson-0-init.md    # Lesson 0: 环境配置教程
+│   ├── lesson-1-multi-tool-agent.md  # Lesson 1: 多工具智能体教程
+│   ├── lesson-2-agent-team.md        # Lesson 2: 多智能体协作教程
+│   └── lesson-3-memory-and-safety.md # Lesson 3: 记忆与安全教程
+└── README.md
+```
+
+## 快速开始
+
+### 1. 进入项目并激活虚拟环境
+
+```powershell
+# 从 ADK学习 文件夹开始
+cd learn-demo\code
+
+# 激活虚拟环境（PowerShell）
+.\env\Scripts\Activate.ps1
+
+# 如果使用 CMD：
+# .\env\Scripts\activate.bat
+```
+
+### 2. 安装依赖
+
+```bash
+# 确保在 learn-demo\code 目录下
+pip install -r requirements.txt
+```
+
+### 3. 配置火山引擎 API
+
+1. 访问 [火山引擎控制台](https://console.volcengine.com/)
+2. 获取 API Key 和 Endpoint ID
+
+```bash
+# 复制模板
+copy .env.example .env
+
+# 编辑 .env 文件，填入：
+# VOLCENGINE_API_KEY=your_volcengine_api_key_here
+# VOLCENGINE_ENDPOINT_ID=your_endpoint_id_here
+```
+
+### 4. 运行测试
+
+```bash
+# 运行示例
+python hello_adk.py
+
+# 或运行 lesson-0 测试脚本
+python lesson-0/test_agent.py
+```
+
+### 5. 学习课程
+
+**Lesson 0: 环境配置**
+```bash
+# 查看教程：learn-demo\docs\lesson-0-init.md
+
+# 确保在 learn-demo\code 目录下
+python lesson-0/test_agent.py
+```
+
+**Lesson 1: 多工具智能体**
+```bash
+# 查看教程：learn-demo\docs\lesson-1-multi-tool-agent.md
+
+# 确保在 learn-demo\code 目录下，且虚拟环境已激活
+# 使用开发界面（推荐）
+adk web
+
+# 或使用终端
+adk run lesson-1
+```
+
+**Lesson 2: 多智能体协作 (Agent Team)**
+```bash
+# 查看教程：learn-demo\docs\lesson-2-agent-team.md
+
+# 确保在 learn-demo\code 目录下，且虚拟环境已激活
+# 使用开发界面（推荐）
+adk web
+
+# 或使用终端
+adk run lesson-2
+```
+
+**Lesson 3: 记忆与安全 (Memory and Safety)**
+```bash
+# 查看教程：learn-demo\docs\lesson-3-memory-and-safety.md
+
+# 确保在 learn-demo\code 目录下，且虚拟环境已激活
+# 使用开发界面（推荐）
+adk web
+
+# 或使用终端
+adk run lesson-3
+```
+
+## 参考资源
+
+- [ADK 官方文档](https://google.github.io/adk-docs/)
+- [ADK GitHub](https://github.com/google/adk-python)
+- [火山引擎控制台](https://console.volcengine.com/)
+- [LiteLLM 文档](https://docs.litellm.ai/)
