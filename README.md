@@ -12,14 +12,22 @@ learn-demo/
 │   ├── lesson-1/           # Lesson 1: 多工具智能体
 │   ├── lesson-2/           # Lesson 2: 多智能体协作
 │   ├── lesson-3/           # Lesson 3: 记忆与安全
+│   ├── lesson-4/           # Lesson 4: 流式智能体
+│   ├── lesson-5/           # Lesson 5: LLM 智能体
+│   ├── lesson-6/           # Lesson 6: 顺序工作流智能体
+│   ├── lesson-7/           # Lesson 7: 循环工作流智能体
 │   ├── .env.example        # 环境变量模板
 │   ├── requirements.txt    # 依赖列表
 │   └── hello_adk.py        # 示例代码
 ├── docs/                   # 教程文档
 │   ├── lesson-0-init.md    # Lesson 0: 环境配置教程
-│   ├── lesson-1-multi-tool-agent.md  # Lesson 1: 多工具智能体教程
-│   ├── lesson-2-agent-team.md        # Lesson 2: 多智能体协作教程
-│   └── lesson-3-memory-and-safety.md # Lesson 3: 记忆与安全教程
+│   ├── lesson-1-multi-tool-agent.md       # Lesson 1: 多工具智能体教程
+│   ├── lesson-2-agent-team.md             # Lesson 2: 多智能体协作教程
+│   ├── lesson-3-memory-and-safety.md      # Lesson 3: 记忆与安全教程
+│   ├── lesson-4-streaming-agent.md        # Lesson 4: 流式智能体教程
+│   ├── lesson-5-llm-agent.md              # Lesson 5: LLM 智能体教程
+│   ├── lesson-6-sequential-agent.md       # Lesson 6: 顺序工作流智能体教程
+│   └── lesson-7-loop-agent.md             # Lesson 7: 循环工作流智能体教程
 └── README.md
 ```
 
@@ -113,6 +121,54 @@ adk web
 
 # 或使用终端
 adk run lesson-3
+```
+
+**Lesson 4: 流式智能体 (Streaming Agent)**
+```bash
+# 查看教程：learn-demo\docs\lesson-4-streaming-agent.md
+
+# 确保在 learn-demo\code 目录下，且虚拟环境已激活
+# 使用开发界面（推荐）
+adk web
+
+# 或使用终端
+adk run lesson-4
+```
+
+**Lesson 5: LLM 智能体 (LLM Agent)**
+```bash
+# 查看教程：learn-demo\docs\lesson-5-llm-agent.md
+
+# 确保在 learn-demo\code 目录下，且虚拟环境已激活
+# 使用开发界面（推荐）
+adk web
+
+# 或使用终端
+adk run lesson-5
+```
+
+**Lesson 6: 顺序工作流智能体 (Sequential Agent)**
+```bash
+# 查看教程：learn-demo\docs\lesson-6-sequential-agent.md
+
+# 确保在 learn-demo\code 目录下，且虚拟环境已激活
+# 使用开发界面（推荐）
+adk web
+
+# 或使用终端
+adk run lesson-6
+```
+
+**Lesson 7: 循环工作流智能体 (Loop Agent)**
+```bash
+# 查看教程：learn-demo\docs\lesson-7-loop-agent.md
+
+# 确保在 learn-demo\code 目录下，且虚拟环境已激活
+# 使用开发界面（推荐）
+adk web
+
+# 或使用终端
+adk run lesson-7
 ```
 
 ## 参考资源

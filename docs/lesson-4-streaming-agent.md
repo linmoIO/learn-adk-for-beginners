@@ -73,7 +73,7 @@ root_agent = Agent(
 
 ```bash
 # 确保在 learn-demo\code 目录下
-cd d:\Linmo\Documents\日常\ADK学习\learn-demo\code
+cd learn-demo\code
 
 # 激活虚拟环境
 .\env\Scripts\Activate.ps1
