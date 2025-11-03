@@ -390,6 +390,17 @@ SequentialAgent(
 - 顺序执行有依赖的任务
 - 循环执行迭代任务
 
+## 参数说明（ParallelAgent）
+
+- **name**: 工作流名称，用于标识该并行工作流
+- **sub_agents**: 子智能体列表，所有子智能体将并发执行（至少 2 个更有意义）
+- **description**: 对工作流的简要描述（可选，用于可读性和可视化）
+
+补充说明：
+- ParallelAgent 自身不使用 LLM；负责并发调度子智能体并等待全部完成
+- 子智能体彼此独立运行，通过 `output_key` 将结果写入 `session.state`
+- 后续阶段（如合成）可从 state 读取各自结果
+
 ## 最佳实践
 
 ### 何时使用 ParallelAgent

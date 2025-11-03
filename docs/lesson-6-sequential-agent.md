@@ -210,6 +210,17 @@ adk run lesson-6
 
 按 `Ctrl+C` 退出。
 
+## 参数说明（SequentialAgent）
+
+- **name**: 工作流名称，用于标识该顺序工作流
+- **sub_agents**: 子智能体列表，按列表顺序依次执行（至少 1 个）
+- **description**: 对工作流的简要描述（可选，用于可读性和可视化）
+
+补充说明：
+- SequentialAgent 本身不使用 LLM；它只负责“按顺序调度”子智能体
+- 子智能体共享同一个 `InvocationContext` 与 `session.state`
+- 适合“严格按顺序”的流水线处理场景
+
 ## 步骤 5: 测试 Sequential Agent
 
 ### 📝 测试提示词示例
