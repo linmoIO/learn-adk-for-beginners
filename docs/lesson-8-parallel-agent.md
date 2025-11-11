@@ -21,7 +21,7 @@
 
 ```powershell
 # 从 ADK学习 文件夹开始，进入项目目录
-cd learn-demo\code
+cd learn-adk-for-beginners\code
 
 # 激活虚拟环境（PowerShell）
 .\env\Scripts\Activate.ps1
@@ -32,7 +32,7 @@ cd learn-demo\code
 
 激活成功后，命令提示符前会出现 `(env)` 标识。
 
-**注意：** 后续所有命令都假设你在 `learn-demo\code` 目录下，且虚拟环境已激活。
+**注意：** 后续所有命令都假设你在 `learn-adk-for-beginners\code` 目录下，且虚拟环境已激活。
 
 ## 课程概述
 
@@ -93,7 +93,7 @@ ParallelAgent(
 创建 `lesson-8-parallel-agent` 文件夹和必要的文件：
 
 ```powershell
-# 确保在 learn-demo\code 目录下
+# 确保在 learn-adk-for-beginners\code 目录下
 # 创建 lesson-8-parallel-agent 目录
 mkdir lesson-8-parallel-agent
 
@@ -104,7 +104,7 @@ New-Item -Path "lesson-8-parallel-agent\agent.py" -ItemType File
 
 **项目结构：**
 ```
-learn-demo\code\
+learn-adk-for-beginners\code\
 ├── lesson-8-parallel-agent\
 │   ├── __init__.py
 │   └── agent.py
@@ -319,7 +319,7 @@ root_agent = sequential_pipeline_agent
 
 ### 使用 ADK CLI 运行
 
-在 `learn-demo\code` 目录下运行：
+在 `learn-adk-for-beginners\code` 目录下运行：
 
 ```powershell
 # 运行 lesson-8-parallel-agent 的智能体
@@ -467,4 +467,5 @@ LlmAgent(
 - [ADK 官方文档 - Parallel Agents](https://google.github.io/adk-docs/agents/workflow-agents/parallel-agents/)
 - [ADK 官方文档 - Workflow Agents](https://google.github.io/adk-docs/agents/)
 - [Session State 文档](https://google.github.io/adk-docs/sessions/state/)
+
 

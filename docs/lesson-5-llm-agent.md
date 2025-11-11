@@ -22,7 +22,7 @@
 
 ```powershell
 # 从 ADK学习 文件夹开始，进入项目目录
-cd learn-demo\code
+cd learn-adk-for-beginners\code
 
 # 激活虚拟环境（PowerShell）
 .\env\Scripts\Activate.ps1
@@ -33,7 +33,7 @@ cd learn-demo\code
 
 激活成功后，命令提示符前会出现 `(env)` 标识。
 
-**注意：** 后续所有命令都假设你在 `learn-demo\code` 目录下，且虚拟环境已激活。
+**注意：** 后续所有命令都假设你在 `learn-adk-for-beginners\code` 目录下，且虚拟环境已激活。
 
 ## 官方文档参考
 
@@ -386,12 +386,12 @@ stateful_capital_agent = Agent(
 
 ## 步骤 2: 运行 Agent
 
-在 `learn-demo\code` 目录下运行：
+在 `learn-adk-for-beginners\code` 目录下运行：
 
 ### 方法 1: 使用 ADK 开发界面 (推荐)
 
 ```bash
-# 确保在 learn-demo\code 目录下，且虚拟环境已激活
+# 确保在 learn-adk-for-beginners\code 目录下，且虚拟环境已激活
 adk web
 ```
 
@@ -430,7 +430,7 @@ adk web --no-reload
 ### 方法 2: 使用终端命令
 
 ```bash
-# 确保在 learn-demo\code 目录下，且虚拟环境已激活
+# 确保在 learn-adk-for-beginners\code 目录下，且虚拟环境已激活
 adk run lesson-5-llm-agent
 ```
 
@@ -546,7 +546,7 @@ Use agent 4: 西班牙的首都是什么？
 运行高级示例脚本，探索动态指令和多工具协作：
 
 ```powershell
-# 确保在 learn-demo\code 目录下，且虚拟环境已激活
+# 确保在 learn-adk-for-beginners\code 目录下，且虚拟环境已激活
 python -m lesson-5-llm-agent.advanced_example
 ```
 
@@ -695,4 +695,5 @@ Test 2: Multi-Tool Comprehensive Agent
 ---
 
 **Happy Coding! 🚀**
+
 

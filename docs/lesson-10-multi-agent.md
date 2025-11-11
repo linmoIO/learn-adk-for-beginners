@@ -21,7 +21,7 @@
 
 ```powershell
 # 从 ADK学习 文件夹开始，进入项目目录
-cd learn-demo\code
+cd learn-adk-for-beginners\code
 
 # 激活虚拟环境（PowerShell）
 .\env\Scripts\Activate.ps1
@@ -32,7 +32,7 @@ cd learn-demo\code
 
 激活成功后，命令提示符前会出现 `(env)` 标识。
 
-**注意：** 后续所有命令都假设你在 `learn-demo\code` 目录下，且虚拟环境已激活。
+**注意：** 后续所有命令都假设你在 `learn-adk-for-beginners\code` 目录下，且虚拟环境已激活。
 
 ## 课程概述
 
@@ -220,7 +220,7 @@ def escalate_to_expert(tool_context):
 项目结构已创建：
 
 ```
-learn-demo\code\
+learn-adk-for-beginners\code\
 ├── lesson-10-multi-agent\
 │   ├── __init__.py
 │   └── agent.py
@@ -360,7 +360,7 @@ root_agent = SequentialAgent(
 
 ### 步骤 4: 运行工作流
 
-在 `learn-demo\code` 目录下运行：
+在 `learn-adk-for-beginners\code` 目录下运行：
 
 #### 使用 ADK 开发界面 (推荐)
 

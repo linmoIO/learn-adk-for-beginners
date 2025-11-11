@@ -22,7 +22,7 @@
 
 ```powershell
 # From ADK learning folder, enter project directory
-cd learn-demo\code
+cd learn-adk-for-beginners\code
 
 # Activate virtual environment (PowerShell)
 .\env\Scripts\Activate.ps1
@@ -33,7 +33,7 @@ cd learn-demo\code
 
 激活成功后，命令提示符前会出现 `(env)` 标识。
 
-**注意：** 后续所有命令都假设你在 `learn-demo\code` 目录下，且虚拟环境已激活。
+**注意：** 后续所有命令都假设你在 `learn-adk-for-beginners\code` 目录下，且虚拟环境已激活。
 
 ## 课程概述
 
@@ -49,7 +49,7 @@ cd learn-demo\code
 创建 `lesson-3-memory-and-safety` 文件夹和必要的文件：
 
 ```powershell
-# Make sure you are in learn-demo\code directory
+# Make sure you are in learn-adk-for-beginners\code directory
 # Create lesson-3-memory-and-safety directory
 mkdir lesson-3-memory-and-safety
 
@@ -60,7 +60,7 @@ New-Item -Path "lesson-3-memory-and-safety\agent.py" -ItemType File
 
 **项目结构：**
 ```
-learn-demo\code\
+learn-adk-for-beginners\code\
 ├── lesson-3-memory-and-safety\
 │   ├── __init__.py
 │   └── agent.py
@@ -387,12 +387,12 @@ tool_context.state["last_city_checked_stateful"] = city
 
 ## 步骤 4: 运行带记忆和安全的 Agent
 
-在 `learn-demo\code` 目录下运行：
+在 `learn-adk-for-beginners\code` 目录下运行：
 
 ### 使用 ADK 开发界面 (推荐)
 
 ```bash
-# Make sure you are in learn-demo\code directory with activated virtual environment
+# Make sure you are in learn-adk-for-beginners\code directory with activated virtual environment
 adk web
 ```
 
@@ -411,7 +411,7 @@ adk web --no-reload
 ### 使用终端命令
 
 ```bash
-# Make sure you are in learn-demo\code directory with activated virtual environment
+# Make sure you are in learn-adk-for-beginners\code directory with activated virtual environment
 adk run lesson-3-memory-and-safety
 ```
 
@@ -516,5 +516,6 @@ adk run lesson-3-memory-and-safety
 - [ADK 官方文档 - Callbacks](https://google.github.io/adk-docs/callbacks/)
 - [ADK 官方文档 - Agent Team Tutorial](https://google.github.io/adk-docs/tutorials/agent-team/)
 - [ADK Python API 文档](https://google.github.io/adk-docs/api-reference/python/)
+
 
 

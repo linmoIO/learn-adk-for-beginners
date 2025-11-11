@@ -21,7 +21,7 @@
 
 ```powershell
 # 从 ADK学习 文件夹开始，进入项目目录
-cd learn-demo\code
+cd learn-adk-for-beginners\code
 
 # 激活虚拟环境（PowerShell）
 .\env\Scripts\Activate.ps1
@@ -32,7 +32,7 @@ cd learn-demo\code
 
 激活成功后，命令提示符前会出现 `(env)` 标识。
 
-**注意：** 后续所有命令都假设你在 `learn-demo\code` 目录下，且虚拟环境已激活。
+**注意：** 后续所有命令都假设你在 `learn-adk-for-beginners\code` 目录下，且虚拟环境已激活。
 
 ## 课程概述
 
@@ -102,7 +102,7 @@ class MyCustomAgent(BaseAgent):
 创建 `lesson-9-custom-agent` 文件夹和必要的文件：
 
 ```powershell
-# 确保在 learn-demo\code 目录下
+# 确保在 learn-adk-for-beginners\code 目录下
 # 创建 lesson-9-custom-agent 目录
 mkdir lesson-9-custom-agent
 
@@ -113,7 +113,7 @@ New-Item -Path "lesson-9-custom-agent\agent.py" -ItemType File
 
 **项目结构：**
 ```
-learn-demo\code\
+learn-adk-for-beginners\code\
 ├── lesson-9-custom-agent\
 │   ├── __init__.py
 │   └── agent.py
@@ -461,7 +461,7 @@ root_agent = StoryFlowAgent(
 
 ### 使用 ADK CLI 运行
 
-在 `learn-demo\code` 目录下运行：
+在 `learn-adk-for-beginners\code` 目录下运行：
 
 ```powershell
 # 运行 lesson-9-custom-agent 的智能体
@@ -950,4 +950,5 @@ async def _run_async_impl(self, ctx):
 - 🎨 创建自己的 Custom Agent 实现独特的工作流
 - 📚 探索 ADK 的其他高级功能（Callbacks, Events, Memory 等）
 - 🚀 将你的 Agent 部署到生产环境（参考 Deploy 文档）
+
 

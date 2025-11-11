@@ -21,7 +21,7 @@
 
 ```powershell
 # 从 ADK学习 根目录进入示例代码目录
-cd learn-demo/code
+cd learn-adk-for-beginners/code
 
 # 激活虚拟环境（PowerShell）
 ./env/Scripts/Activate.ps1
@@ -84,7 +84,7 @@ adk create --type=config my_agent
 编辑 `root_agent.yaml`，粘贴最小示例（与上方一致）即可。
 
 本课程在仓库中已提供一个最小 root_agent.yaml：
-- `learn-demo/code/lesson-11-config-agent/root_agent.yaml`
+- `learn-adk-for-beginners/code/lesson-11-config-agent/root_agent.yaml`
 
 > 说明：为保持 KISS 与 YAGNI，本课仅提供最小 YAML，避免额外样板或不可用代码。
 
@@ -210,6 +210,7 @@ instruction: You are a helpful math tutor. Explain concepts and solve problems s
 
 ## 本课代码位置
 
-- 最小配置：`learn-demo/code/lesson-11-config-agent/root_agent.yaml`
+- 最小配置：`learn-adk-for-beginners/code/lesson-11-config-agent/root_agent.yaml`
 
 本课遵循 KISS / YAGNI 原则，仅提供最小可用示例，避免冗余样板代码；如需扩展，可按上面的示例在本地补充更多 YAML/工具文件。
+

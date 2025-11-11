@@ -21,7 +21,7 @@
 ### Windows PowerShell:
 ```powershell
 # 从 ADK学习 文件夹开始，进入项目目录
-cd learn-demo\code
+cd learn-adk-for-beginners\code
 
 # 创建虚拟环境（如果还没创建）
 python -m venv env
@@ -33,7 +33,7 @@ python -m venv env
 ### Windows CMD:
 ```cmd
 # 从 ADK学习 文件夹开始
-cd learn-demo\code
+cd learn-adk-for-beginners\code
 python -m venv env
 .\env\Scripts\activate.bat
 ```
@@ -47,7 +47,7 @@ python -m venv env
 ### 安装命令：
 
 ```bash
-# 确保在 learn-demo\code 目录下，且虚拟环境已激活
+# 确保在 learn-adk-for-beginners\code 目录下，且虚拟环境已激活
 pip install --upgrade pip
 pip install -r requirements.txt
 ```
@@ -72,10 +72,10 @@ python lesson-0-init/verify_python.py
 1. 访问 [火山引擎控制台](https://console.volcengine.com/)
 2. 创建或选择模型推理服务
 3. 获取 API Key 和 Endpoint ID
-4. 在 `learn-demo\code` 目录下，复制 `.env.example` 文件并重命名为 `.env`
+4. 在 `learn-adk-for-beginners\code` 目录下，复制 `.env.example` 文件并重命名为 `.env`
 
 ```powershell
-# 确保在 learn-demo\code 目录下
+# 确保在 learn-adk-for-beginners\code 目录下
 # PowerShell
 copy .env.example .env
 
@@ -139,7 +139,7 @@ python lesson-0-init/test_agent.py
 **激活虚拟环境:**
 ```powershell
 # 从 ADK学习 文件夹开始
-cd learn-demo\code
+cd learn-adk-for-beginners\code
 
 # PowerShell
 .\env\Scripts\Activate.ps1
@@ -150,7 +150,7 @@ cd learn-demo\code
 
 **运行 Python 脚本:**
 ```bash
-# 确保在 learn-demo\code 目录下
+# 确保在 learn-adk-for-beginners\code 目录下
 python your_script.py
 ```
 
@@ -168,4 +168,5 @@ python your_script.py
 2. .env 文件是否正确配置
 3. 火山引擎 API 密钥和 Endpoint ID 是否有效
 4. 网络连接是否正常
+
 

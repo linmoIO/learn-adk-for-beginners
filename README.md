@@ -5,7 +5,7 @@ Google Agent Development Kit (ADK) 学习项目。
 ## 项目结构
 
 ```
-learn-demo/
+learn-adk-for-beginners/
 ├── code/                                  # 代码目录
 │   ├── env/                               # Python 虚拟环境
 │   ├── lesson-0-init/                     # Lesson 0: 环境配置
@@ -43,7 +43,7 @@ learn-demo/
 
 ```powershell
 # 从 ADK学习 文件夹开始
-cd learn-demo\code
+cd learn-adk-for-beginners\code
 
 # 激活虚拟环境（PowerShell）
 .\env\Scripts\Activate.ps1
@@ -55,7 +55,7 @@ cd learn-demo\code
 ### 2. 安装依赖
 
 ```bash
-# 确保在 learn-demo\code 目录下
+# 确保在 learn-adk-for-beginners\code 目录下
 pip install -r requirements.txt
 ```
 
@@ -87,17 +87,17 @@ python lesson-0-init/test_agent.py
 
 **Lesson 0: 环境配置**
 ```bash
-# 查看教程：learn-demo\docs\lesson-0-init.md
+# 查看教程：learn-adk-for-beginners\docs\lesson-0-init.md
 
-# 确保在 learn-demo\code 目录下
+# 确保在 learn-adk-for-beginners\code 目录下
 python lesson-0-init/test_agent.py
 ```
 
 **Lesson 1: 多工具智能体**
 ```bash
-# 查看教程：learn-demo\docs\lesson-1-multi-tool-agent.md
+# 查看教程：learn-adk-for-beginners\docs\lesson-1-multi-tool-agent.md
 
-# 确保在 learn-demo\code 目录下，且虚拟环境已激活
+# 确保在 learn-adk-for-beginners\code 目录下，且虚拟环境已激活
 # 使用开发界面（推荐）
 adk web
 
@@ -107,9 +107,9 @@ adk run lesson-1-multi-tool-agent
 
 **Lesson 2: 多智能体协作 (Agent Team)**
 ```bash
-# 查看教程：learn-demo\docs\lesson-2-agent-team.md
+# 查看教程：learn-adk-for-beginners\docs\lesson-2-agent-team.md
 
-# 确保在 learn-demo\code 目录下，且虚拟环境已激活
+# 确保在 learn-adk-for-beginners\code 目录下，且虚拟环境已激活
 # 使用开发界面（推荐）
 adk web
 
@@ -119,9 +119,9 @@ adk run lesson-2-agent-team
 
 **Lesson 3: 记忆与安全 (Memory and Safety)**
 ```bash
-# 查看教程：learn-demo\docs\lesson-3-memory-and-safety.md
+# 查看教程：learn-adk-for-beginners\docs\lesson-3-memory-and-safety.md
 
-# 确保在 learn-demo\code 目录下，且虚拟环境已激活
+# 确保在 learn-adk-for-beginners\code 目录下，且虚拟环境已激活
 # 使用开发界面（推荐）
 adk web
 
@@ -131,9 +131,9 @@ adk run lesson-3-memory-and-safety
 
 **Lesson 4: 流式智能体 (Streaming Agent)**
 ```bash
-# 查看教程：learn-demo\docs\lesson-4-streaming-agent.md
+# 查看教程：learn-adk-for-beginners\docs\lesson-4-streaming-agent.md
 
-# 确保在 learn-demo\code 目录下，且虚拟环境已激活
+# 确保在 learn-adk-for-beginners\code 目录下，且虚拟环境已激活
 # 使用开发界面（推荐）
 adk web
 
@@ -143,9 +143,9 @@ adk run lesson-4-streaming-agent
 
 **Lesson 5: LLM 智能体 (LLM Agent)**
 ```bash
-# 查看教程：learn-demo\docs\lesson-5-llm-agent.md
+# 查看教程：learn-adk-for-beginners\docs\lesson-5-llm-agent.md
 
-# 确保在 learn-demo\code 目录下，且虚拟环境已激活
+# 确保在 learn-adk-for-beginners\code 目录下，且虚拟环境已激活
 # 使用开发界面（推荐）
 adk web
 
@@ -155,9 +155,9 @@ adk run lesson-5-llm-agent
 
 **Lesson 6: 顺序工作流智能体 (Sequential Agent)**
 ```bash
-# 查看教程：learn-demo\docs\lesson-6-sequential-agent.md
+# 查看教程：learn-adk-for-beginners\docs\lesson-6-sequential-agent.md
 
-# 确保在 learn-demo\code 目录下，且虚拟环境已激活
+# 确保在 learn-adk-for-beginners\code 目录下，且虚拟环境已激活
 # 使用开发界面（推荐）
 adk web
 
@@ -167,9 +167,9 @@ adk run lesson-6-sequential-agent
 
 **Lesson 7: 循环工作流智能体 (Loop Agent)**
 ```bash
-# 查看教程：learn-demo\docs\lesson-7-loop-agent.md
+# 查看教程：learn-adk-for-beginners\docs\lesson-7-loop-agent.md
 
-# 确保在 learn-demo\code 目录下，且虚拟环境已激活
+# 确保在 learn-adk-for-beginners\code 目录下，且虚拟环境已激活
 # 使用开发界面（推荐）
 adk web
 
@@ -183,3 +183,4 @@ adk run lesson-7-loop-agent
 - [ADK GitHub](https://github.com/google/adk-python)
 - [火山引擎控制台](https://console.volcengine.com/)
 - [LiteLLM 文档](https://docs.litellm.ai/)
+

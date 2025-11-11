@@ -32,7 +32,7 @@
 ## 项目结构
 
 ```
-learn-demo\code\lesson-4-streaming-agent\
+learn-adk-for-beginners\code\lesson-4-streaming-agent\
 ├── __init__.py           # 包初始化
 ├── agent.py              # Science Teacher Agent 定义
 └── live_audio_app.py     # 自定义音频应用（可选）
@@ -72,8 +72,8 @@ root_agent = Agent(
 ### 1. 启动 Dev UI
 
 ```bash
-# 确保在 learn-demo\code 目录下
-cd learn-demo\code
+# 确保在 learn-adk-for-beginners\code 目录下
+cd learn-adk-for-beginners\code
 
 # 激活虚拟环境
 .\env\Scripts\Activate.ps1
@@ -282,4 +282,5 @@ conda install pyaudio
 - [ADK Streaming配置文档](https://google.github.io/adk-docs/streaming/configuration/)
 - [Gemini Live API文档](https://cloud.google.com/vertex-ai/generative-ai/docs/live-api)
 - [PyAudio文档](https://people.csail.mit.edu/hubert/pyaudio/docs/)
+
 
