@@ -80,22 +80,22 @@ LoopAgent(
 
 ## 步骤 1: 创建项目结构
 
-创建 `lesson-7` 文件夹和必要的文件：
+创建 `lesson-7-loop-agent` 文件夹和必要的文件：
 
 ```powershell
 # 确保在 learn-demo\code 目录下
-# 创建 lesson-7 目录
-mkdir lesson-7
+# 创建 lesson-7-loop-agent 目录
+mkdir lesson-7-loop-agent
 
 # 创建必要的文件
-New-Item -Path "lesson-7\__init__.py" -ItemType File
-New-Item -Path "lesson-7\agent.py" -ItemType File
+New-Item -Path "lesson-7-loop-agent\__init__.py" -ItemType File
+New-Item -Path "lesson-7-loop-agent\agent.py" -ItemType File
 ```
 
 **项目结构：**
 ```
 learn-demo\code\
-├── lesson-7\
+├── lesson-7-loop-agent\
 │   ├── __init__.py
 │   └── agent.py
 ├── .env
@@ -104,7 +104,7 @@ learn-demo\code\
 
 ## 步骤 2: 理解迭代文档改进流水线
 
-查看 `lesson-7\agent.py`，我们的流水线包含：
+查看 `lesson-7-loop-agent\agent.py`，我们的流水线包含：
 
 ### 第一阶段：初稿生成（执行1次）
 
@@ -301,14 +301,14 @@ adk web --no-reload
 **使用步骤：**
 
 1. 打开浏览器访问 `http://localhost:8000`
-2. 在左上角下拉菜单选择 `lesson-7`
+2. 在左上角下拉菜单选择 `lesson-7-loop-agent`
 3. 在聊天框输入故事主题进行测试
 
 ### 使用终端命令
 
 ```bash
 # 确保在 learn-demo\code 目录下，且虚拟环境已激活
-adk run lesson-7
+adk run lesson-7-loop-agent
 ```
 
 按 `Ctrl+C` 退出。

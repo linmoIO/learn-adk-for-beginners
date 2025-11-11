@@ -32,7 +32,7 @@
 ## 项目结构
 
 ```
-learn-demo\code\lesson-4\
+learn-demo\code\lesson-4-streaming-agent\
 ├── __init__.py           # 包初始化
 ├── agent.py              # Science Teacher Agent 定义
 └── live_audio_app.py     # 自定义音频应用（可选）
@@ -86,7 +86,7 @@ adk web
 ### 2. 在浏览器中测试
 
 1. 打开浏览器访问 `http://localhost:8000`
-2. 在左上角下拉菜单选择 `lesson-4`
+2. 在左上角下拉菜单选择 `lesson-4-streaming-agent`
 3. **点击右上角的 "Token Streaming" 开关**
 4. 输入问题，例如：
    - "What's the electron?" (英文)
@@ -143,8 +143,8 @@ pip install pyaudio
 ### 2. 运行音频应用
 
 ```bash
-# 确保在 lesson-4 目录下
-cd lesson-4
+# 确保在 lesson-4-streaming-agent 目录下
+cd lesson-4-streaming-agent
 
 # 运行音频应用
 python live_audio_app.py

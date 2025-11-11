@@ -90,22 +90,22 @@ ParallelAgent(
 
 ## 步骤 1: 创建项目结构
 
-创建 `lesson-8` 文件夹和必要的文件：
+创建 `lesson-8-parallel-agent` 文件夹和必要的文件：
 
 ```powershell
 # 确保在 learn-demo\code 目录下
-# 创建 lesson-8 目录
-mkdir lesson-8
+# 创建 lesson-8-parallel-agent 目录
+mkdir lesson-8-parallel-agent
 
 # 创建必要的文件
-New-Item -Path "lesson-8\__init__.py" -ItemType File
-New-Item -Path "lesson-8\agent.py" -ItemType File
+New-Item -Path "lesson-8-parallel-agent\__init__.py" -ItemType File
+New-Item -Path "lesson-8-parallel-agent\agent.py" -ItemType File
 ```
 
 **项目结构：**
 ```
 learn-demo\code\
-├── lesson-8\
+├── lesson-8-parallel-agent\
 │   ├── __init__.py
 │   └── agent.py
 ├── .env
@@ -114,7 +114,7 @@ learn-demo\code\
 
 ## 步骤 2: 实现并行研究智能体
 
-打开 `lesson-8\agent.py`，添加以下代码：
+打开 `lesson-8-parallel-agent\agent.py`，添加以下代码：
 
 ### 2.1 导入依赖和配置
 
@@ -322,8 +322,8 @@ root_agent = sequential_pipeline_agent
 在 `learn-demo\code` 目录下运行：
 
 ```powershell
-# 运行 lesson-8 的智能体
-adk run lesson-8/agent.py
+# 运行 lesson-8-parallel-agent 的智能体
+adk run lesson-8-parallel-agent/agent.py
 ```
 
 ### 测试查询

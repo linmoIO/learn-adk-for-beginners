@@ -46,22 +46,22 @@ cd learn-demo\code
 
 ## 步骤 1: 创建项目结构
 
-创建 `lesson-3` 文件夹和必要的文件：
+创建 `lesson-3-memory-and-safety` 文件夹和必要的文件：
 
 ```powershell
 # Make sure you are in learn-demo\code directory
-# Create lesson-3 directory
-mkdir lesson-3
+# Create lesson-3-memory-and-safety directory
+mkdir lesson-3-memory-and-safety
 
 # Create necessary files
-New-Item -Path "lesson-3\__init__.py" -ItemType File
-New-Item -Path "lesson-3\agent.py" -ItemType File
+New-Item -Path "lesson-3-memory-and-safety\__init__.py" -ItemType File
+New-Item -Path "lesson-3-memory-and-safety\agent.py" -ItemType File
 ```
 
 **项目结构：**
 ```
 learn-demo\code\
-├── lesson-3\
+├── lesson-3-memory-and-safety\
 │   ├── __init__.py
 │   └── agent.py
 ├── .env
@@ -75,7 +75,7 @@ learn-demo\code\
 - **Session State**: 跨对话轮次保存信息的字典
 - **ToolContext**: 在工具函数中访问和修改 session state 的接口
 
-将以下代码复制到 `lesson-3\agent.py`：
+将以下代码复制到 `lesson-3-memory-and-safety\agent.py`：
 
 ```python
 """
@@ -329,7 +329,7 @@ root_agent = Agent(
 
 ### 编写 __init__.py
 
-将以下代码复制到 `lesson-3\__init__.py`：
+将以下代码复制到 `lesson-3-memory-and-safety\__init__.py`：
 
 ```python
 from . import agent
@@ -405,14 +405,14 @@ adk web --no-reload
 **使用步骤：**
 
 1. 打开浏览器访问 `http://localhost:8000`
-2. 在左上角下拉菜单选择 `lesson-3`
+2. 在左上角下拉菜单选择 `lesson-3-memory-and-safety`
 3. 在聊天框输入问题进行测试
 
 ### 使用终端命令
 
 ```bash
 # Make sure you are in learn-demo\code directory with activated virtual environment
-adk run lesson-3
+adk run lesson-3-memory-and-safety
 ```
 
 按 `Ctrl+C` 退出。

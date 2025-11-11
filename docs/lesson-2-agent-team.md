@@ -46,22 +46,22 @@ cd learn-demo\code
 
 ## 步骤 1: 创建项目结构
 
-创建 `lesson-2` 文件夹和必要的文件：
+创建 `lesson-2-agent-team` 文件夹和必要的文件：
 
 ```powershell
 # Make sure you are in learn-demo\code directory
-# Create lesson-2 directory
-mkdir lesson-2
+# Create lesson-2-agent-team directory
+mkdir lesson-2-agent-team
 
 # Create necessary files
-New-Item -Path "lesson-2\__init__.py" -ItemType File
-New-Item -Path "lesson-2\agent.py" -ItemType File
+New-Item -Path "lesson-2-agent-team\__init__.py" -ItemType File
+New-Item -Path "lesson-2-agent-team\agent.py" -ItemType File
 ```
 
 **项目结构：**
 ```
 learn-demo\code\
-├── lesson-2\
+├── lesson-2-agent-team\
 │   ├── __init__.py
 │   └── agent.py
 ├── .env
@@ -78,7 +78,7 @@ learn-demo\code\
 - ✅ Sub-agents 专注于各自的任务
 - ✅ 通过 description 实现自动路由
 
-将以下代码复制到 `lesson-2\agent.py`：
+将以下代码复制到 `lesson-2-agent-team\agent.py`：
 
 ```python
 """
@@ -210,7 +210,7 @@ root_agent = Agent(
 
 ### 编写 __init__.py
 
-将以下代码复制到 `lesson-2\__init__.py`：
+将以下代码复制到 `lesson-2-agent-team\__init__.py`：
 
 ```python
 from . import agent
@@ -279,14 +279,14 @@ adk web --no-reload
 **使用步骤：**
 
 1. 打开浏览器访问 `http://localhost:8000`
-2. 在左上角下拉菜单选择 `lesson-2`
+2. 在左上角下拉菜单选择 `lesson-2-agent-team`
 3. 在聊天框输入问题进行测试
 
 ### 使用终端命令
 
 ```bash
 # Make sure you are in learn-demo\code directory with activated virtual environment
-adk run lesson-2
+adk run lesson-2-agent-team
 ```
 
 按 `Ctrl+C` 退出。

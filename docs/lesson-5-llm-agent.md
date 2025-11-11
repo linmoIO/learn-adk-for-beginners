@@ -284,7 +284,7 @@ agent = Agent(
 Lesson 5 代码已准备好，文件结构如下：
 
 ```
-lesson-5/
+lesson-5-llm-agent/
 ├── __init__.py                 # 包初始化
 ├── agent.py                    # 5 个 Agent：4个专业Agent + 1个Coordinator
 │                                # - root_agent (Coordinator) 智能路由
@@ -299,7 +299,7 @@ lesson-5/
 
 ## 步骤 1: 基础 Agent 配置
 
-在 `lesson-5/agent.py` 中，我们定义了 4 个 Agent，每个展示不同特性：
+在 `lesson-5-llm-agent/agent.py` 中，我们定义了 4 个 Agent，每个展示不同特性：
 
 ### Agent 1: Basic Capital Agent
 
@@ -404,7 +404,7 @@ adk web --no-reload
 **使用步骤：**
 
 1. 打开浏览器访问 `http://localhost:8000`
-2. 在左上角下拉菜单选择 `lesson-5`
+2. 在左上角下拉菜单选择 `lesson-5-llm-agent`
 3. 开始对话！Lesson-5 使用了智能路由的 **Coordinator Agent**，它会根据您的查询自动选择最合适的 sub-agent
 
 **明确指定 Agent：**
@@ -431,7 +431,7 @@ adk web --no-reload
 
 ```bash
 # 确保在 learn-demo\code 目录下，且虚拟环境已激活
-adk run lesson-5
+adk run lesson-5-llm-agent
 ```
 
 按 `Ctrl+C` 退出。
@@ -547,7 +547,7 @@ Use agent 4: 西班牙的首都是什么？
 
 ```powershell
 # 确保在 learn-demo\code 目录下，且虚拟环境已激活
-python -m lesson-5.advanced_example
+python -m lesson-5-llm-agent.advanced_example
 ```
 
 **这将展示：**

@@ -43,22 +43,22 @@ cd learn-demo\code
 
 ## 步骤 1: 创建项目结构
 
-创建 `lesson-1` 文件夹和必要的文件：
+创建 `lesson-1-multi-tool-agent` 文件夹和必要的文件：
 
 ```powershell
 # 确保在 learn-demo\code 目录下
-# 创建 lesson-1 目录
-mkdir lesson-1
+# 创建 lesson-1-multi-tool-agent 目录
+mkdir lesson-1-multi-tool-agent
 
 # 创建必要的文件
-New-Item -Path "lesson-1\__init__.py" -ItemType File
-New-Item -Path "lesson-1\agent.py" -ItemType File
+New-Item -Path "lesson-1-multi-tool-agent\__init__.py" -ItemType File
+New-Item -Path "lesson-1-multi-tool-agent\agent.py" -ItemType File
 ```
 
 **项目结构：**
 ```
 learn-demo\code\
-├── lesson-1\
+├── lesson-1-multi-tool-agent\
 │   ├── __init__.py
 │   └── agent.py
 ├── .env
@@ -74,7 +74,7 @@ ADK 中的工具函数就是普通的 Python 函数，但需要：
 - ✅ 完整的 docstring（描述功能、参数、返回值）
 - ✅ 类型注解 (Type hints)
 
-将以下代码复制到 `lesson-1\agent.py`：
+将以下代码复制到 `lesson-1-multi-tool-agent\agent.py`：
 
 ```python
 """
@@ -168,7 +168,7 @@ root_agent = Agent(
 
 ### 编写 __init__.py
 
-将以下代码复制到 `lesson-1\__init__.py`：
+将以下代码复制到 `lesson-1-multi-tool-agent\__init__.py`：
 
 ```python
 from . import agent
@@ -227,14 +227,14 @@ adk web --no-reload
 **使用步骤：**
 
 1. 打开浏览器访问 `http://localhost:8000`
-2. 在左上角下拉菜单选择 `lesson-1`
+2. 在左上角下拉菜单选择 `lesson-1-multi-tool-agent`
 3. 在聊天框输入问题进行测试
 
 ### 使用终端命令
 
 ```bash
 # 确保在 learn-demo\code 目录下，且虚拟环境已激活
-adk run lesson-1
+adk run lesson-1-multi-tool-agent
 ```
 
 按 `Ctrl+C` 退出。

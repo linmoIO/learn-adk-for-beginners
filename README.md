@@ -6,28 +6,34 @@ Google Agent Development Kit (ADK) 学习项目。
 
 ```
 learn-demo/
-├── code/                   # 代码目录
-│   ├── env/                # Python 虚拟环境
-│   ├── lesson-0/           # Lesson 0: 环境配置
-│   ├── lesson-1/           # Lesson 1: 多工具智能体
-│   ├── lesson-2/           # Lesson 2: 多智能体协作
-│   ├── lesson-3/           # Lesson 3: 记忆与安全
-│   ├── lesson-4/           # Lesson 4: 流式智能体
-│   ├── lesson-5/           # Lesson 5: LLM 智能体
-│   ├── lesson-6/           # Lesson 6: 顺序工作流智能体
-│   ├── lesson-7/           # Lesson 7: 循环工作流智能体
-│   ├── .env.example        # 环境变量模板
-│   ├── requirements.txt    # 依赖列表
-│   └── hello_adk.py        # 示例代码
-├── docs/                   # 教程文档
-│   ├── lesson-0-init.md    # Lesson 0: 环境配置教程
+├── code/                                  # 代码目录
+│   ├── env/                               # Python 虚拟环境
+│   ├── lesson-0-init/                     # Lesson 0: 环境配置
+│   ├── lesson-1-multi-tool-agent/         # Lesson 1: 多工具智能体
+│   ├── lesson-2-agent-team/               # Lesson 2: 多智能体协作
+│   ├── lesson-3-memory-and-safety/        # Lesson 3: 记忆与安全
+│   ├── lesson-4-streaming-agent/          # Lesson 4: 流式智能体
+│   ├── lesson-5-llm-agent/                # Lesson 5: LLM 智能体
+│   ├── lesson-6-sequential-agent/         # Lesson 6: 顺序工作流智能体
+│   ├── lesson-7-loop-agent/               # Lesson 7: 循环工作流智能体
+│   ├── lesson-8-parallel-agent/           # Lesson 8: 并行工作流智能体
+│   ├── lesson-9-custom-agent/             # Lesson 9: 自定义智能体
+│   ├── lesson-10-multi-agent/             # Lesson 10: 多智能体系统
+│   ├── .env.example                       # 环境变量模板
+│   ├── requirements.txt                   # 依赖列表
+│   └── hello_adk.py                       # 示例代码
+├── docs/                                  # 教程文档
+│   ├── lesson-0-init.md                   # Lesson 0: 环境配置教程
 │   ├── lesson-1-multi-tool-agent.md       # Lesson 1: 多工具智能体教程
 │   ├── lesson-2-agent-team.md             # Lesson 2: 多智能体协作教程
 │   ├── lesson-3-memory-and-safety.md      # Lesson 3: 记忆与安全教程
 │   ├── lesson-4-streaming-agent.md        # Lesson 4: 流式智能体教程
 │   ├── lesson-5-llm-agent.md              # Lesson 5: LLM 智能体教程
 │   ├── lesson-6-sequential-agent.md       # Lesson 6: 顺序工作流智能体教程
-│   └── lesson-7-loop-agent.md             # Lesson 7: 循环工作流智能体教程
+│   ├── lesson-7-loop-agent.md             # Lesson 7: 循环工作流智能体教程
+│   ├── lesson-8-parallel-agent.md         # Lesson 8: 并行工作流智能体教程
+│   ├── lesson-9-custom-agent.md           # Lesson 9: 自定义智能体教程
+│   └── lesson-10-multi-agent.md           # Lesson 10: 多智能体系统教程
 └── README.md
 ```
 
@@ -73,8 +79,8 @@ copy .env.example .env
 # 运行示例
 python hello_adk.py
 
-# 或运行 lesson-0 测试脚本
-python lesson-0/test_agent.py
+# 或运行 lesson-0-init 测试脚本
+python lesson-0-init/test_agent.py
 ```
 
 ### 5. 学习课程
@@ -84,7 +90,7 @@ python lesson-0/test_agent.py
 # 查看教程：learn-demo\docs\lesson-0-init.md
 
 # 确保在 learn-demo\code 目录下
-python lesson-0/test_agent.py
+python lesson-0-init/test_agent.py
 ```
 
 **Lesson 1: 多工具智能体**
@@ -96,7 +102,7 @@ python lesson-0/test_agent.py
 adk web
 
 # 或使用终端
-adk run lesson-1
+adk run lesson-1-multi-tool-agent
 ```
 
 **Lesson 2: 多智能体协作 (Agent Team)**
@@ -108,7 +114,7 @@ adk run lesson-1
 adk web
 
 # 或使用终端
-adk run lesson-2
+adk run lesson-2-agent-team
 ```
 
 **Lesson 3: 记忆与安全 (Memory and Safety)**
@@ -120,7 +126,7 @@ adk run lesson-2
 adk web
 
 # 或使用终端
-adk run lesson-3
+adk run lesson-3-memory-and-safety
 ```
 
 **Lesson 4: 流式智能体 (Streaming Agent)**
@@ -132,7 +138,7 @@ adk run lesson-3
 adk web
 
 # 或使用终端
-adk run lesson-4
+adk run lesson-4-streaming-agent
 ```
 
 **Lesson 5: LLM 智能体 (LLM Agent)**
@@ -144,7 +150,7 @@ adk run lesson-4
 adk web
 
 # 或使用终端
-adk run lesson-5
+adk run lesson-5-llm-agent
 ```
 
 **Lesson 6: 顺序工作流智能体 (Sequential Agent)**
@@ -156,7 +162,7 @@ adk run lesson-5
 adk web
 
 # 或使用终端
-adk run lesson-6
+adk run lesson-6-sequential-agent
 ```
 
 **Lesson 7: 循环工作流智能体 (Loop Agent)**
@@ -168,7 +174,7 @@ adk run lesson-6
 adk web
 
 # 或使用终端
-adk run lesson-7
+adk run lesson-7-loop-agent
 ```
 
 ## 参考资源

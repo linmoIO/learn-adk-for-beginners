@@ -99,22 +99,22 @@ class MyCustomAgent(BaseAgent):
 
 ## 步骤 1: 创建项目结构
 
-创建 `lesson-9` 文件夹和必要的文件：
+创建 `lesson-9-custom-agent` 文件夹和必要的文件：
 
 ```powershell
 # 确保在 learn-demo\code 目录下
-# 创建 lesson-9 目录
-mkdir lesson-9
+# 创建 lesson-9-custom-agent 目录
+mkdir lesson-9-custom-agent
 
 # 创建必要的文件
-New-Item -Path "lesson-9\__init__.py" -ItemType File
-New-Item -Path "lesson-9\agent.py" -ItemType File
+New-Item -Path "lesson-9-custom-agent\__init__.py" -ItemType File
+New-Item -Path "lesson-9-custom-agent\agent.py" -ItemType File
 ```
 
 **项目结构：**
 ```
 learn-demo\code\
-├── lesson-9\
+├── lesson-9-custom-agent\
 │   ├── __init__.py
 │   └── agent.py
 ├── .env
@@ -123,7 +123,7 @@ learn-demo\code\
 
 ## 步骤 2: 理解自适应故事工作流
 
-查看 `lesson-9\agent.py`，我们的自定义工作流包含四个阶段：
+查看 `lesson-9-custom-agent\agent.py`，我们的自定义工作流包含四个阶段：
 
 ### 完整工作流图
 
@@ -464,8 +464,8 @@ root_agent = StoryFlowAgent(
 在 `learn-demo\code` 目录下运行：
 
 ```powershell
-# 运行 lesson-9 的智能体
-adk run lesson-9/agent.py
+# 运行 lesson-9-custom-agent 的智能体
+adk run lesson-9-custom-agent/agent.py
 ```
 
 或使用 adk web 界面：
@@ -474,7 +474,7 @@ adk run lesson-9/agent.py
 # 启动 Web 界面
 adk web --no-reload
 
-# 在浏览器中选择 lesson-9
+# 在浏览器中选择 lesson-9-custom-agent
 ```
 
 ### 测试查询

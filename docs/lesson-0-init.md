@@ -62,7 +62,7 @@ pip install -r requirements.txt
 ### 验证 Python 版本
 
 ```bash
-python lesson-0/verify_python.py
+python lesson-0-init/verify_python.py
 ```
 
 ## 步骤 3: 配置火山引擎凭证
@@ -101,13 +101,13 @@ VOLCENGINE_ENDPOINT_ID=your_endpoint_id_here
 ### 验证 ADK 安装
 
 ```bash
-python lesson-0/verify_adk.py
+python lesson-0-init/verify_adk.py
 ```
 
 ### 检查环境变量配置
 
 ```bash
-python lesson-0/check_env.py
+python lesson-0-init/check_env.py
 ```
 
 ## 步骤 5: 创建并测试 Agent
@@ -115,7 +115,7 @@ python lesson-0/check_env.py
 运行完整的 Agent 测试，包括创建 Agent 和执行测试对话：
 
 ```bash
-python lesson-0/test_agent.py
+python lesson-0-init/test_agent.py
 ```
 
 这个脚本会：
@@ -133,13 +133,6 @@ python lesson-0/test_agent.py
 ✅ 安装了 ADK 和相关依赖  
 ✅ 配置了火山引擎凭证  
 ✅ 验证了安装并成功运行了第一个 Agent  
-
-### 下一步
-
-你现在可以：
-1. 探索 ADK 的核心概念（Agent, Tools, Multi-Agent Systems）
-2. 学习如何创建自定义工具
-3. 构建更复杂的 Agent 应用
 
 ### 常用命令速查
 

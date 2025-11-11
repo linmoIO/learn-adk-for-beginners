@@ -86,22 +86,22 @@ SequentialAgent(
 
 ## 步骤 1: 创建项目结构
 
-创建 `lesson-6` 文件夹和必要的文件：
+创建 `lesson-6-sequential-agent` 文件夹和必要的文件：
 
 ```powershell
 # 确保在 learn-demo\code 目录下
-# 创建 lesson-6 目录
-mkdir lesson-6
+# 创建 lesson-6-sequential-agent 目录
+mkdir lesson-6-sequential-agent
 
 # 创建必要的文件
-New-Item -Path "lesson-6\__init__.py" -ItemType File
-New-Item -Path "lesson-6\agent.py" -ItemType File
+New-Item -Path "lesson-6-sequential-agent\__init__.py" -ItemType File
+New-Item -Path "lesson-6-sequential-agent\agent.py" -ItemType File
 ```
 
 **项目结构：**
 ```
 learn-demo\code\
-├── lesson-6\
+├── lesson-6-sequential-agent\
 │   ├── __init__.py
 │   └── agent.py
 ├── .env
@@ -110,7 +110,7 @@ learn-demo\code\
 
 ## 步骤 2: 理解代码开发流水线
 
-查看 `lesson-6\agent.py`，我们的流水线包含三个阶段：
+查看 `lesson-6-sequential-agent\agent.py`，我们的流水线包含三个阶段：
 
 1. **Code Writer Agent**
    - 输入：用户的代码需求
@@ -198,14 +198,14 @@ adk web --no-reload
 **使用步骤：**
 
 1. 打开浏览器访问 `http://localhost:8000`
-2. 在左上角下拉菜单选择 `lesson-6`
+2. 在左上角下拉菜单选择 `lesson-6-sequential-agent`
 3. 在聊天框输入代码需求进行测试
 
 ### 使用终端命令
 
 ```bash
 # 确保在 learn-demo\code 目录下，且虚拟环境已激活
-adk run lesson-6
+adk run lesson-6-sequential-agent
 ```
 
 按 `Ctrl+C` 退出。

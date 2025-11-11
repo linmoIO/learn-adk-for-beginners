@@ -221,7 +221,7 @@ def escalate_to_expert(tool_context):
 
 ```
 learn-demo\code\
-├── lesson-10\
+├── lesson-10-multi-agent\
 │   ├── __init__.py
 │   └── agent.py
 ├── .env
@@ -371,13 +371,13 @@ adk web --no-reload
 
 **使用步骤：**
 1. 打开浏览器访问 `http://localhost:8000`
-2. 在左上角下拉菜单选择 `lesson-10`
+2. 在左上角下拉菜单选择 `lesson-10-multi-agent`
 3. 在聊天框输入审批请求进行测试
 
 #### 使用终端命令
 
 ```powershell
-adk run lesson-10/agent.py
+adk run lesson-10-multi-agent/agent.py
 ```
 
 按 `Ctrl+C` 退出。
