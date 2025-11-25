@@ -79,7 +79,7 @@ root_agent = Agent(
     description=(
         "Agent to answer questions about the time and weather in a city."
     ),
-    instruction=(
+    instruction=( # System prompt
         "You are a helpful agent who can answer user questions about the time and weather in a city. "
         "Use the provided tools to get accurate information. Answer in Chinese."
     ),

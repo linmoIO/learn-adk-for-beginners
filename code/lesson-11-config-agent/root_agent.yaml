@@ -4,5 +4,5 @@ model: gemini-2.5-flash
 description: A helper agent that can answer users' questions.
 instruction: You are an agent to help answer users' various questions.
 
-# 提示：ADK 的 Agent Config 目前仅支持 Gemini 系列模型；
-# 火山引擎模型在配置式（YAML）模式下暂不支持，需使用代码式 Agent。
+# Note: ADK Agent Config currently supports Gemini models only.
+# Volcengine models are not supported in YAML config mode; use code-defined Agents instead.

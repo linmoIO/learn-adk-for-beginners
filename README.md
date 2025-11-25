@@ -19,6 +19,8 @@ learn-adk-for-beginners/
 │   ├── lesson-8-parallel-agent/           # Lesson 8: 并行工作流智能体
 │   ├── lesson-9-custom-agent/             # Lesson 9: 自定义智能体
 │   ├── lesson-10-multi-agent/             # Lesson 10: 多智能体系统
+│   ├── lesson-11-config-agent/            # Lesson 11: 配置式 Agent
+│   ├── lesson-12-custom-tools/            # Lesson 12: 自定义工具
 │   ├── .env.example                       # 环境变量模板
 │   ├── requirements.txt                   # 依赖列表
 │   └── hello_adk.py                       # 示例代码
@@ -33,7 +35,9 @@ learn-adk-for-beginners/
 │   ├── lesson-7-loop-agent.md             # Lesson 7: 循环工作流智能体教程
 │   ├── lesson-8-parallel-agent.md         # Lesson 8: 并行工作流智能体教程
 │   ├── lesson-9-custom-agent.md           # Lesson 9: 自定义智能体教程
-│   └── lesson-10-multi-agent.md           # Lesson 10: 多智能体系统教程
+│   ├── lesson-10-multi-agent.md           # Lesson 10: 多智能体系统教程
+│   ├── lesson-11-config-agent.md          # Lesson 11: 配置式 Agent 教程
+│   └── lesson-12-custom-tools.md          # Lesson 12: 自定义工具教程
 └── README.md
 ```
 
@@ -177,10 +181,69 @@ adk web
 adk run lesson-7-loop-agent
 ```
 
+**Lesson 8: 并行工作流智能体 (Parallel Agent)**
+```bash
+# 查看教程：learn-adk-for-beginners\docs\lesson-8-parallel-agent.md
+
+# 确保在 learn-adk-for-beginners\code 目录下，且虚拟环境已激活
+# 使用开发界面（推荐）
+adk web
+
+# 或使用终端
+adk run lesson-8-parallel-agent
+```
+
+**Lesson 9: 自定义智能体 (Custom Agent)**
+```bash
+# 查看教程：learn-adk-for-beginners\docs\lesson-9-custom-agent.md
+
+# 确保在 learn-adk-for-beginners\code 目录下，且虚拟环境已激活
+# 使用开发界面（推荐）
+adk web
+
+# 或使用终端
+adk run lesson-9-custom-agent
+```
+
+**Lesson 10: 多智能体系统 (Multi-Agent)**
+```bash
+# 查看教程：learn-adk-for-beginners\docs\lesson-10-multi-agent.md
+
+# 确保在 learn-adk-for-beginners\code 目录下，且虚拟环境已激活
+# 使用开发界面（推荐）
+adk web
+
+# 或使用终端
+adk run lesson-10-multi-agent
+```
+
+**Lesson 11: 配置式 Agent (Config Agent)**
+```bash
+# 查看教程：learn-adk-for-beginners\docs\lesson-11-config-agent.md
+
+# 确保在 learn-adk-for-beginners\code 目录下，且虚拟环境已激活
+# 使用开发界面（推荐）
+adk web
+
+# 或使用终端
+adk run lesson-11-config-agent
+```
+
+**Lesson 12: 自定义工具 (Custom Tools)**
+```bash
+# 查看教程：learn-adk-for-beginners\docs\lesson-12-custom-tools.md
+
+# 确保在 learn-adk-for-beginners\code 目录下，且虚拟环境已激活
+# 使用开发界面（推荐）
+adk web
+
+# 或使用终端
+adk run lesson-12-custom-tools
+```
+
 ## 参考资源
 
 - [ADK 官方文档](https://google.github.io/adk-docs/)
 - [ADK GitHub](https://github.com/google/adk-python)
 - [火山引擎控制台](https://console.volcengine.com/)
 - [LiteLLM 文档](https://docs.litellm.ai/)
-

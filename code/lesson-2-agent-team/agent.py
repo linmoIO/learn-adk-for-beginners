@@ -127,3 +127,5 @@ root_agent = Agent(
     # Key change: Link the sub-agents here!
     sub_agents=[greeting_agent, farewell_agent],
 )
+
+# root agent（tl, search for weather) -> greeting_agent (say hello), farewell_agent (say goodbye)
